@@ -1,0 +1,15 @@
+[project]
+name = "celery_project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "celery>=5.6.2",
+    "dotenv>=0.9.9",
+    "fastapi>=0.135.2",
+    "redis>=7.4.0",
+    "requests>=2.32.5",
+    "streamlit>=1.55.0",
+    "uvicorn>=0.42.0",
+]
